@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will PRECISIONMEDICINE-2027 take place?",
     answer:
-      "PRECISIONMEDICINE-2027 will held on May 24–25, 2027, in Vienna, Austria",
+      "PRECISIONMEDICINE-2027 will be held on May 24–25, 2027, in Vienna, Austria",
   },
   {
     question: "What are the highlights of PRECISIONMEDICINE-2027?",
